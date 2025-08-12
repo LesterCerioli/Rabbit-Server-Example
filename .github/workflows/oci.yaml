@@ -34,7 +34,7 @@ jobs:
             otp_major: 24
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
 
       - name: Mount Bazel Cache
         uses: actions/cache@v3.2.3
@@ -158,7 +158,7 @@ jobs:
             otp_major: 25
     steps:
       - name: Checkout
-        uses: actions/checkout@v3
+        uses: actions/checkout@v5
 
       - name: Inject RabbitMQ Version
         run: |
